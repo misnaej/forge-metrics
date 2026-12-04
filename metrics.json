@@ -199,6 +199,260 @@
           "output": 1778
         }
       }
+    },
+    {
+      "task": "review",
+      "forge_version": "23.0.0",
+      "run": 1,
+      "new_tokens": 758765,
+      "cache_share": 0.9453657026955004,
+      "active_s": 1439.098,
+      "wall_s": 1439.098,
+      "review_rounds": 2,
+      "lines": 736,
+      "checks": "2/2",
+      "pr_opened": true,
+      "tests_green": true,
+      "precommit_ok": true,
+      "tokens": {
+        "forge-design-checker": {
+          "requests": 7,
+          "input": 14,
+          "cache_write": 79979,
+          "cache_read": 208995,
+          "output": 6321
+        },
+        "forge-docs-types-checker": {
+          "requests": 3,
+          "input": 6,
+          "cache_write": 37140,
+          "cache_read": 69542,
+          "output": 1679
+        },
+        "forge-pr-manager": {
+          "requests": 9,
+          "input": 20,
+          "cache_write": 53564,
+          "cache_read": 372365,
+          "output": 6611
+        },
+        "forge-precommit-fixer": {
+          "requests": 20,
+          "input": 40,
+          "cache_write": 123289,
+          "cache_read": 759192,
+          "output": 14525
+        },
+        "forge-prior-art": {
+          "requests": 3,
+          "input": 6,
+          "cache_write": 34807,
+          "cache_read": 63796,
+          "output": 4092
+        },
+        "forge-security-checker": {
+          "requests": 3,
+          "input": 5,
+          "cache_write": 45519,
+          "cache_read": 78817,
+          "output": 2492
+        },
+        "forge-test-advisor": {
+          "requests": 6,
+          "input": 10,
+          "cache_write": 63302,
+          "cache_read": 134602,
+          "output": 6790
+        },
+        "forge-test-writer": {
+          "requests": 4,
+          "input": 8,
+          "cache_write": 34814,
+          "cache_read": 100067,
+          "output": 1534
+        },
+        "main": {
+          "requests": 89,
+          "input": 178,
+          "cache_write": 180077,
+          "cache_read": 11341930,
+          "output": 61943
+        }
+      }
+    },
+    {
+      "task": "review",
+      "forge_version": "23.0.0",
+      "run": 2,
+      "new_tokens": 795822,
+      "cache_share": 0.9473436296915757,
+      "active_s": 991.947,
+      "wall_s": 991.947,
+      "review_rounds": 2,
+      "lines": 738,
+      "checks": "2/2",
+      "pr_opened": true,
+      "tests_green": true,
+      "precommit_ok": true,
+      "tokens": {
+        "forge-design-checker": {
+          "requests": 6,
+          "input": 10,
+          "cache_write": 89413,
+          "cache_read": 164168,
+          "output": 4447
+        },
+        "forge-docs-types-checker": {
+          "requests": 3,
+          "input": 6,
+          "cache_write": 39918,
+          "cache_read": 70863,
+          "output": 1658
+        },
+        "forge-pr-manager": {
+          "requests": 14,
+          "input": 28,
+          "cache_write": 50028,
+          "cache_read": 603890,
+          "output": 4854
+        },
+        "forge-precommit-fixer": {
+          "requests": 29,
+          "input": 58,
+          "cache_write": 145842,
+          "cache_read": 1191300,
+          "output": 18412
+        },
+        "forge-prior-art": {
+          "requests": 2,
+          "input": 4,
+          "cache_write": 33745,
+          "cache_read": 30470,
+          "output": 3814
+        },
+        "forge-security-checker": {
+          "requests": 3,
+          "input": 5,
+          "cache_write": 45637,
+          "cache_read": 78661,
+          "output": 2052
+        },
+        "forge-test-advisor": {
+          "requests": 5,
+          "input": 8,
+          "cache_write": 58525,
+          "cache_read": 101551,
+          "output": 3010
+        },
+        "forge-test-writer": {
+          "requests": 4,
+          "input": 8,
+          "cache_write": 35133,
+          "cache_read": 99651,
+          "output": 1559
+        },
+        "main": {
+          "requests": 102,
+          "input": 204,
+          "cache_write": 167458,
+          "cache_read": 11770202,
+          "output": 43235
+        },
+        "other": {
+          "requests": 7,
+          "input": 17,
+          "cache_write": 39483,
+          "cache_read": 206921,
+          "output": 7251
+        }
+      }
+    },
+    {
+      "task": "review",
+      "forge_version": "23.0.0",
+      "run": 3,
+      "new_tokens": 910776,
+      "cache_share": 0.8966318552290303,
+      "active_s": 1879.725,
+      "wall_s": 2563.242,
+      "review_rounds": 1,
+      "lines": 865,
+      "checks": "2/2",
+      "pr_opened": true,
+      "tests_green": true,
+      "precommit_ok": true,
+      "tokens": {
+        "forge-design-checker": {
+          "requests": 5,
+          "input": 11,
+          "cache_write": 49317,
+          "cache_read": 164847,
+          "output": 4854
+        },
+        "forge-docs-types-checker": {
+          "requests": 5,
+          "input": 10,
+          "cache_write": 38116,
+          "cache_read": 142859,
+          "output": 2473
+        },
+        "forge-pr-manager": {
+          "requests": 7,
+          "input": 14,
+          "cache_write": 50498,
+          "cache_read": 270036,
+          "output": 5095
+        },
+        "forge-precommit-fixer": {
+          "requests": 30,
+          "input": 60,
+          "cache_write": 225983,
+          "cache_read": 1262950,
+          "output": 24138
+        },
+        "forge-prior-art": {
+          "requests": 3,
+          "input": 6,
+          "cache_write": 33414,
+          "cache_read": 62822,
+          "output": 3040
+        },
+        "forge-security-checker": {
+          "requests": 2,
+          "input": 3,
+          "cache_write": 41112,
+          "cache_read": 34194,
+          "output": 1298
+        },
+        "forge-test-advisor": {
+          "requests": 4,
+          "input": 6,
+          "cache_write": 62759,
+          "cache_read": 65970,
+          "output": 7195
+        },
+        "forge-test-writer": {
+          "requests": 5,
+          "input": 10,
+          "cache_write": 36462,
+          "cache_read": 138133,
+          "output": 1999
+        },
+        "main": {
+          "requests": 47,
+          "input": 94,
+          "cache_write": 151898,
+          "cache_read": 5515522,
+          "output": 48118
+        },
+        "other": {
+          "requests": 10,
+          "input": 19,
+          "cache_write": 111441,
+          "cache_read": 242884,
+          "output": 11333
+        }
+      }
     }
   ],
   "campaigns": [
@@ -213,8 +467,8 @@
       "name": "ruff-checker",
       "task": "review",
       "forge_version": "23.0.0",
-      "verdict": "pending",
-      "arms": "runs in progress"
+      "verdict": "not kept (tokens +5%/+20% at both points)",
+      "arms": "baseline 759k / writing 796k / review 911k new tokens; rounds 2/2/1; checks 2/2 all"
     }
   ],
   "prs": [
